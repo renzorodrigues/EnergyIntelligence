@@ -1,0 +1,60 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{53FE745D-F6C8-4FAB-BE15-87D0ADD6AC09}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnergyIntelligence.API", "src\EnergyIntelligence.API\EnergyIntelligence.API.csproj", "{73AD2C06-DB39-5977-918D-F440F33FF3DA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnergyIntelligence.Application", "src\EnergyIntelligence.Application\EnergyIntelligence.Application.csproj", "{78E7BB1D-5D26-D938-A2F6-EA2AD9F7AB73}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnergyIntelligence.Domain", "src\EnergyIntelligence.Domain\EnergyIntelligence.Domain.csproj", "{7801868F-8D6D-76E9-4349-58BADA5AF0E3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnergyIntelligence.Infrastructure", "src\EnergyIntelligence.Infrastructure\EnergyIntelligence.Infrastructure.csproj", "{57653BBA-FEE8-EAC9-75CF-307C12A4057A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnergyIntelligence.Tests", "tests\EnergyIntelligence.Tests\EnergyIntelligence.Tests.csproj", "{A0EC7740-8484-6EAD-A7D4-0996762DAACD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{73AD2C06-DB39-5977-918D-F440F33FF3DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{73AD2C06-DB39-5977-918D-F440F33FF3DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{73AD2C06-DB39-5977-918D-F440F33FF3DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{73AD2C06-DB39-5977-918D-F440F33FF3DA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{78E7BB1D-5D26-D938-A2F6-EA2AD9F7AB73}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{78E7BB1D-5D26-D938-A2F6-EA2AD9F7AB73}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{78E7BB1D-5D26-D938-A2F6-EA2AD9F7AB73}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{78E7BB1D-5D26-D938-A2F6-EA2AD9F7AB73}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7801868F-8D6D-76E9-4349-58BADA5AF0E3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7801868F-8D6D-76E9-4349-58BADA5AF0E3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7801868F-8D6D-76E9-4349-58BADA5AF0E3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7801868F-8D6D-76E9-4349-58BADA5AF0E3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{57653BBA-FEE8-EAC9-75CF-307C12A4057A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{57653BBA-FEE8-EAC9-75CF-307C12A4057A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{57653BBA-FEE8-EAC9-75CF-307C12A4057A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{57653BBA-FEE8-EAC9-75CF-307C12A4057A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A0EC7740-8484-6EAD-A7D4-0996762DAACD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A0EC7740-8484-6EAD-A7D4-0996762DAACD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A0EC7740-8484-6EAD-A7D4-0996762DAACD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A0EC7740-8484-6EAD-A7D4-0996762DAACD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{73AD2C06-DB39-5977-918D-F440F33FF3DA} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{78E7BB1D-5D26-D938-A2F6-EA2AD9F7AB73} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{7801868F-8D6D-76E9-4349-58BADA5AF0E3} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{57653BBA-FEE8-EAC9-75CF-307C12A4057A} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{A0EC7740-8484-6EAD-A7D4-0996762DAACD} = {53FE745D-F6C8-4FAB-BE15-87D0ADD6AC09}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4864855D-7B17-4C0B-95E6-81E47CFCEBEF}
+	EndGlobalSection
+EndGlobal
